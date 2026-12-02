@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-CheckinsApplication<checkins>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/checkins",
+            "mainClass": "cl.vitairos.checkins.CheckinsApplication",
+            "projectName": "checkins",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-CitasApplication<citas>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/citas",
+            "mainClass": "cl.vitairos.citas.CitasApplication",
+            "projectName": "citas",
+            "args": ""
+        }
+    ]
+}
